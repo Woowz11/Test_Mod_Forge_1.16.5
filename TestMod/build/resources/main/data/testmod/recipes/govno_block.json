@@ -1,0 +1,13 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"pattern":[
+		"##",
+		"##"
+	],
+	"key":{
+		"#":{"item":"testmod:govno"}
+	},
+	"result":{
+		"item":"testmod:govno_block"
+	}
+}
